@@ -6,7 +6,7 @@ Aplicação web de **e-commerce de roupas desenvolvida com Django**, criada como
 
 ## 📌 Sobre o projeto
 
-O **LabDeProg** é uma aplicação de loja virtual que permite aos usuários navegar pela plataforma, visualizar produtos e realizar operações relacionadas ao carrinho de compras.
+O **LabDeProg** é uma aplicação de loja virtual que permite aos usuários navegar pela plataforma, criar uma conta, fazer login e visualizar os produtos em destaque. O carrinho de compras ainda não foi implementado.
 
 O projeto foi desenvolvido de forma colaborativa e também serve como base para estudos e práticas de **Quality Assurance (QA)**, incluindo elaboração de cenários de teste, identificação de possíveis problemas e documentação de resultados.
 
@@ -16,7 +16,7 @@ O projeto foi desenvolvido de forma colaborativa e também serve como base para 
 
 * **Python**
 * **Django**
-* **SQLite**
+* **MySQL**
 * **HTML5**
 * **CSS3**
 * **Pytest**
@@ -38,12 +38,11 @@ O projeto foi desenvolvido de forma colaborativa e também serve como base para 
 * Visualização de produtos
 * Navegação pelo catálogo
 
-### 🛒 Carrinho
+### 🛒 Carrinho (planejado)
 
-* Adição de produtos
-* Alteração da quantidade de produtos
-* Remoção de produtos
-* Visualização dos produtos adicionados
+Por enquanto só o ícone aparece na página. Próximos passos:
+
+* Adição, alteração de quantidade e remoção de produtos
 * Cálculo do valor total
 
 ---
@@ -210,7 +209,7 @@ O desenvolvimento do projeto permitiu praticar conceitos como:
 
 O projeto também está sendo utilizado como ambiente prático para desenvolvimento de conhecimentos em **Quality Assurance**.
 
-O processo inclui a criação de cenários e casos de teste para funcionalidades como login, produtos e carrinho de compras, além da utilização de ferramentas e conceitos relacionados a:
+O processo inclui a criação de cenários e casos de teste para funcionalidades como cadastro, login e produtos, além da utilização de ferramentas e conceitos relacionados a:
 
 * Test Case Design
 * Boundary Value Analysis
