@@ -61,11 +61,11 @@ WSGI_APPLICATION = 'meu_projeto.wsgi.application'
 DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.mysql',
-        'NAME': 'meu_banco',   
-        'USER': 'root', 
-        'PASSWORD': '123456', 
-        'HOST': 'localhost',  
-        'PORT': '3306',  
+        'NAME': os.environ.get('DB_NAME', 'meu_banco'),
+        'USER': os.environ.get('DB_USER', 'root'),
+        'PASSWORD': os.environ.get('DB_PASSWORD', ''),
+        'HOST': os.environ.get('DB_HOST', 'localhost'),
+        'PORT': os.environ.get('DB_PORT', '3306'),
         'OPTIONS': {
             'charset': 'utf8mb4',
             'init_command': "SET sql_mode='STRICT_TRANS_TABLES'"
@@ -124,7 +124,7 @@ LOGGING = {
         },
     },
 }
-SECRET_KEY = '12bqqvdj_bt&5b+-s(bmtbodlx@)%i6m642)dbvcni#8hmp@)4'
+SECRET_KEY = os.environ.get('SECRET_KEY', 'apenas-para-desenvolvimento')
 
 #Define o padrão de IDs automáticos para BigAutoField,suportando mais registros.
 DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'

@@ -81,6 +81,14 @@ git clone https://github.com/lucasbrol/labdeprog.git
 cd labdeprog
 ```
 
+### Configure as variáveis de ambiente
+
+Copie `.env.example` para `.env` e troque os valores:
+
+```bash
+cp .env.example .env
+```
+
 ### Execute a aplicação
 
 ```bash
@@ -129,6 +137,8 @@ source venv/bin/activate
 ```bash
 pip install -r requirements.txt
 ```
+
+Sem Docker, defina no terminal as variáveis do `.env.example` (com `DB_HOST=localhost`) antes de continuar.
 
 ### 4. Execute as migrações
 

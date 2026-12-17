@@ -1,6 +1,7 @@
 # Environment
 .env
 .env.*
+!.env.example
 
 # Python
 __pycache__/
@@ -18,3 +19,6 @@ venv/
 # IDE
 .vscode/
 .idea/
+
+# Dados gerados no login
+autenticacao/views/users.json
