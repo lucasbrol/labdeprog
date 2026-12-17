@@ -1,2 +1,10 @@
 Django>=4.0
-mysqlclient
+djangorestframework
+pymysql
+cryptography
+Pillow
+
+# Testes
+pytest
+pytest-django
+beautifulsoup4
